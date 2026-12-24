@@ -6,6 +6,8 @@
 
 **LDA** es un diario de lectura pensado para anotar un libro o un cómic desde el móvil justo al terminarlo. Así, al llegar diciembre, se pueden recuperar tanto las cifras del año como las impresiones que dejó cada historia.
 
+[📚 Abrir la aplicación](https://eripinor.github.io/lecturas-lda/)
+
 ## El proyecto de clase
 
 Se ha desarrollado esta aplicación con **OpenCode** como parte del bootcamp de Python, análisis de datos e inteligencia artificial de **Upgrade Hub**. El ejercicio de clase ha consistido en crear una herramienta sencilla para resolver una necesidad del día a día.
